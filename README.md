@@ -1,0 +1,16 @@
+# ストックワン
+
+ストックを管理するアプリです。
+
+- `apps/web` — LINEミニアプリ向けのWeb画面（Vite + React）
+- `apps/ios` — SwiftUIアプリの追加予定先
+
+## Web版の開発
+
+```sh
+cd apps/web
+npm ci
+npm run dev
+```
+
+本番用のビルドには `npm run build` を使います。
