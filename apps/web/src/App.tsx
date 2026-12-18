@@ -1,7 +1,7 @@
 export default function App() {
   return (
-    <main>
-      <h1>ストックワン</h1>
+    <main className="p-6">
+      <h1 className="text-2xl font-bold">ストックワン</h1>
     </main>
   )
 }
