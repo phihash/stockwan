@@ -3,7 +3,7 @@
 ストックを管理するアプリです。
 
 - `apps/web` — LINEミニアプリ向けのWeb画面（Vite + React）
-- `apps/ios` — SwiftUIアプリの追加予定先
+- `apps/ios` — SwiftUIアプリ（`apps/ios/stock.xcodeproj`）
 
 ## Web版の開発
 
