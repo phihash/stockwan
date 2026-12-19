@@ -1,7 +1,7 @@
 export default function App() {
   return (
-    <main className="p-6">
-      <h1 className="text-2xl font-bold">ストックワン</h1>
+    <main className="grid min-h-dvh place-items-center p-6">
+      <h1 className="text-2xl font-bold sm:text-3xl">ストックワン</h1>
     </main>
   )
 }
