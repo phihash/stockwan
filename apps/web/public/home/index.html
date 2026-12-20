@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ストックワン</title>
+    <link rel="manifest" href="/home/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/home/icon-192.png">
+    <style>
+      body { margin: 0; background: #f1f7f5; color: #14392f; font: 1rem/1.8 system-ui, sans-serif; }
+      main { max-width: 25rem; margin: auto; padding: 8vh 1.25rem; }
+      img { border-radius: 22%; }
+      h1 { font-size: 1.45rem; }
+      h2 { font-size: 1rem; margin-bottom: 0; }
+      p { margin-top: .25rem; }
+      a { display: block; margin-top: 2rem; padding: 1rem; background: #087957; color: white; border-radius: 1rem; text-align: center; font-weight: bold; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/home/icon-192.png" width="72" height="72" alt="">
+      <h1>ストックワン</h1>
+      <section id="guide">
+        <p>ホーム画面に追加すると、アイコンからLINEのトークを開けます。</p>
+        <h2>iPhone（Safari）</h2>
+        <p>共有メニューで「ホーム画面に追加」を選びます。「Webアプリとして開く」があればオンにして「追加」を押してください。</p>
+        <h2>Android（Chrome）</h2>
+        <p>右上の「︙」から「ホーム画面に追加」を選び、「インストール」を押してください。</p>
+      </section>
+      <a id="chat" href="https://line.me/R/oaMessage/%40661ssxeq">LINEでトークを開く</a>
+    </main>
+    <script>
+      const chat = document.getElementById('chat')
+      if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) {
+        document.getElementById('guide').hidden = true
+        location.replace(chat.href)
+      }
+    </script>
+  </body>
+</html>
