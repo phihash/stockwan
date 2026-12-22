@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+@font-face {
+  font-family: 'Zen Maru Gothic';
+  src: url('/fonts/zen-maru-black.woff2') format('woff2');
+  font-weight: 900;
+  font-display: swap;
+}
+
+@theme {
+  --font-round: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', sans-serif;
+}

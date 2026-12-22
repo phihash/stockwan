@@ -47,7 +47,7 @@ export default function DrawerMenu() {
       >
         <nav className="min-h-full w-4/5 max-w-xs bg-white p-4">
           <div className="mb-6 flex items-center justify-between pl-3">
-            <span className="text-lg font-bold">ストックワン</span>
+            <span className="font-round text-lg font-black">ストックワン</span>
             <button
               aria-label="メニューを閉じる"
               onClick={toggleMenu}

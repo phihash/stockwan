@@ -1,3 +1,4 @@
+import LaunchScreen from './LaunchScreen'
 import type { ReactNode } from 'react'
 import { useLiff } from './hooks/useLiff'
 
@@ -5,7 +6,7 @@ export default function LiffGate({ children }: { children: ReactNode }) {
   const status = useLiff()
 
   if (status === 'loading') {
-    return <p role="status" className="grid min-h-dvh place-items-center">起動中…</p>
+    return <LaunchScreen />
   }
 
   if (status === 'error') {

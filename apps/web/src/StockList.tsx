@@ -17,7 +17,7 @@ export default function StockList() {
   return (
     <>
       <div className="mb-4 flex items-baseline justify-between">
-        <h2 className="text-xl font-bold">ストックリスト</h2>
+        <h2 className="font-round text-xl font-black">ストックリスト</h2>
         <span className="text-sm text-slate-600">{samples.length}品目</span>
       </div>
       <ul className="divide-y divide-slate-100 rounded-2xl bg-white px-3 shadow-sm min-[360px]:px-4">
